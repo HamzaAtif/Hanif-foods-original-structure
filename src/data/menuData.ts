@@ -1,0 +1,210 @@
+export interface MenuItem {
+  id: string;
+  name: string;
+  pricePerKg: number;
+  minOrder: number;
+  description?: string;
+  popular?: boolean;
+  image?: string;
+}
+
+export interface MenuCategory {
+  id: string;
+  name: string;
+  items: MenuItem[];
+}
+
+export const menuCategories: MenuCategory[] = [
+  {
+    id: 'bbq',
+    name: 'Bar B Q Menu',
+    items: [
+      { id: 'bbq1', name: 'Bihari Tikka', pricePerKg: 2800, minOrder: 3, popular: true, image: '/src/assets/images/menu/bihari-tikka.jpg' },
+      { id: 'bbq2', name: 'Malai Tikka', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/malai-tikka.jpg' },
+      { id: 'bbq3', name: 'Balochi Tikka', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/balochi-tikka.jpg' },
+      { id: 'bbq4', name: 'Labneese Boti/Girll', pricePerKg: 2700, minOrder: 3, image: '/src/assets/images/menu/labneese-boti.jpg' },
+      { id: 'bbq5', name: 'Beef Bihari Boti', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/beef-bihari-boti.jpg' },
+      { id: 'bbq6', name: 'Afghani Boti', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/afghani-boti.jpg' },
+      { id: 'bbq7', name: 'Chatakh Boti', pricePerKg: 2600, minOrder: 3, popular: true, image: '/src/assets/images/menu/chatakh-boti.jpg' },
+      { id: 'bbq8', name: 'Shashlik Boti', pricePerKg: 2700, minOrder: 3, image: '/src/assets/images/menu/shashlik-boti.jpg' },
+      { id: 'bbq9', name: 'Morican Boti', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/morican-boti.jpg' },
+      { id: 'bbq10', name: 'Dhaga Kabab', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/dhaga-kabab.jpg' },
+      { id: 'bbq11', name: 'Seekh Kabab', pricePerKg: 2200, minOrder: 3, popular: true, image: '/src/assets/images/menu/seekh-kabab.jpg' },
+      { id: 'bbq12', name: 'Turkish Kabab', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/turkish-kabab.jpg' },
+      { id: 'bbq13', name: 'Hunzai Kabab', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/hunzai-kabab.jpg' },
+      { id: 'bbq14', name: 'Angara Kabab', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/angara-kabab.jpg' },
+      { id: 'bbq15', name: 'Nalki Kabab', pricePerKg: 2700, minOrder: 3, image: '/src/assets/images/menu/nalki-kabab.jpg' },
+      { id: 'bbq16', name: 'Chaska Kabab', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/chaska-kabab.jpg' },
+      { id: 'bbq17', name: 'Chicken Cheese Kabab', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/chicken-cheese-kabab.jpg' },
+      { id: 'bbq18', name: 'Mutton Chanp Grill', pricePerKg: 3200, minOrder: 3, image: '/src/assets/images/menu/mutton-chanp-grill.jpg' },
+      { id: 'bbq19', name: 'Prawns BBQ', pricePerKg: 3500, minOrder: 3, image: '/src/assets/images/menu/prawns-bbq.jpg' },
+      { id: 'bbq20', name: 'Grilled Fish', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/grilled-fish.jpg' },
+      { id: 'bbq21', name: 'Chicken Steam', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/chicken-steam.jpg' },
+      { id: 'bbq22', name: 'Mutton Steam', pricePerKg: 3000, minOrder: 3, image: '/src/assets/images/menu/mutton-steam.jpg' },
+    ],
+  },
+  {
+    id: 'curries',
+    name: 'Curries Menu',
+    items: [
+      { id: 'cur1', name: 'Qorma / Badami Qorma', pricePerKg: 2400, minOrder: 3, popular: true, image: '/src/assets/images/menu/qorma-badami.jpg' },
+      { id: 'cur2', name: 'White Qorma', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/white-qorma.jpg' },
+      { id: 'cur3', name: 'Kunna Paya', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/kunna-paya.jpg' },
+      { id: 'cur4', name: 'Achar Gosht', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/achar-gosht.jpg' },
+      { id: 'cur5', name: 'Green Stew', pricePerKg: 2300, minOrder: 3, image: '/src/assets/images/menu/green-stew.jpg' },
+      { id: 'cur6', name: 'Hari Mirch Qeema', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/hari-mirch-qeema.jpg' },
+      { id: 'cur7', name: 'Dum Qeema', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/dum-qeema.jpg' },
+      { id: 'cur8', name: 'Palak Paneer', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/palak-paneer.jpg' },
+      { id: 'cur9', name: 'Koftay', pricePerKg: 2300, minOrder: 3, image: '/src/assets/images/menu/koftay.jpg' },
+      { id: 'cur10', name: 'Shab Daig', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/shab-daig.jpg' },
+      { id: 'cur11', name: 'Karahi', pricePerKg: 2600, minOrder: 3, popular: true, image: '/src/assets/images/menu/karahi.jpg' },
+      { id: 'cur12', name: 'Green Karahi', pricePerKg: 2700, minOrder: 3, image: '/src/assets/images/menu/green-karahi.jpg' },
+      { id: 'cur13', name: 'White Karahi', pricePerKg: 2700, minOrder: 3, image: '/src/assets/images/menu/white-karahi.jpg' },
+      { id: 'cur14', name: 'Butter Karahi', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/butter-karahi.jpg' },
+      { id: 'cur15', name: 'Tikka Karahi', pricePerKg: 2900, minOrder: 3, popular: true, image: '/src/assets/images/menu/tikka-karahi.jpg' },
+      { id: 'cur16', name: 'Balochi Karahi', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/balochi-karahi.jpg' },
+      { id: 'cur17', name: 'Chicken Makhni Handi', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/chicken-makhni-handi.jpg' },
+      { id: 'cur18', name: 'Chicken White Handi', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/chicken-white-handi.jpg' },
+      { id: 'cur19', name: 'Haleem Beef & Chicken', pricePerKg: 2000, minOrder: 3, description: 'With Green & Red Spices', image: '/src/assets/images/menu/haleem.jpg' },
+    ],
+  },
+  {
+    id: 'fry',
+    name: 'Fry Cuisine Menu',
+    items: [
+      { id: 'fry1', name: 'Broast', pricePerKg: 2200, minOrder: 3, popular: true, image: '/src/assets/images/menu/broast.jpg' },
+      { id: 'fry2', name: 'Chargha Broast', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/chargha-broast.jpg' },
+      { id: 'fry3', name: 'Chicken Ala Kiev', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/chicken-ala-kiev.jpg' },
+      { id: 'fry4', name: 'Chicken Cordon Bleu', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/chicken-cordon-bleu.jpg' },
+      { id: 'fry5', name: 'Fish Biscuit', pricePerKg: 2500, minOrder: 3, image: '/src/assets/images/menu/fish-biscuit.jpg' },
+      { id: 'fry6', name: 'Fish Lahori', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/fish-lahori.jpg' },
+      { id: 'fry7', name: 'Prawn Tempura', pricePerKg: 3200, minOrder: 3, image: '/src/assets/images/menu/prawn-tempura.jpg' },
+      { id: 'fry8', name: 'Arabian Puff', pricePerKg: 2000, minOrder: 3, image: '/src/assets/images/menu/arabian-puff.jpg' },
+      { id: 'fry9', name: 'Chicken Cheese Strips', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/chicken-cheese-strips.jpg' },
+      { id: 'fry10', name: 'Toffe Kabab', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/toffe-kabab.jpg' },
+      { id: 'fry11', name: 'Chapli Kabab', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/chapli-kabab.jpg' },
+      { id: 'fry12', name: 'Chicken Cheese Cone', pricePerKg: 2400, minOrder: 5, popular: true, image: '/src/assets/images/menu/chicken-cheese-cone.jpg' },
+      { id: 'fry13', name: 'Peri Bite', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/peri-bite.jpg' },
+      { id: 'fry14', name: 'Mint Roll', pricePerKg: 2000, minOrder: 3, image: '/src/assets/images/menu/mint-roll.jpg' },
+      { id: 'fry15', name: 'Wonton', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/wonton.jpg' },
+      { id: 'fry16', name: 'Chicken/Beef Samosa', pricePerKg: 1600, minOrder: 3, image: '/src/assets/images/menu/samosa.jpg' },
+      { id: 'fry17', name: 'Spring Roll', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/spring-roll.jpg' },
+      { id: 'fry18', name: 'Chicky Micky', pricePerKg: 2000, minOrder: 3, image: '/src/assets/images/menu/chicky-micky.jpg' },
+      { id: 'fry19', name: 'Chicken Dynamite', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/chicken-dynamite.jpg' },
+      { id: 'fry20', name: 'Chicken Pocket', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/chicken-pocket.jpg' },
+      { id: 'fry21', name: 'Chicken Jalapeno', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/chicken-jalapeno.jpg' },
+    ],
+  },
+  {
+    id: 'chinese',
+    name: 'Chinese Cuisine Menu',
+    items: [
+      { id: 'chi1', name: 'Chicken Chilli', pricePerKg: 2200, minOrder: 3, popular: true, image: '/src/assets/images/menu/chicken-chilli.jpg' },
+      { id: 'chi2', name: 'Chicken / Beef Dry', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/chicken-beef-dry.jpg' },
+      { id: 'chi3', name: 'Chicken Jalfrezi', pricePerKg: 2300, minOrder: 3, image: '/src/assets/images/menu/chicken-jalfrezi.jpg' },
+      { id: 'chi4', name: 'Chicken Manchurian', pricePerKg: 2200, minOrder: 3, popular: true, image: '/src/assets/images/menu/chicken-manchurian.jpg' },
+      { id: 'chi5', name: 'Szehwan Chicken', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/szehwan-chicken.jpg' },
+      { id: 'chi6', name: 'Lemon Chicken', pricePerKg: 2300, minOrder: 3, image: '/src/assets/images/menu/lemon-chicken.jpg' },
+      { id: 'chi7', name: 'Kung Pao Chicken', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/kung-pao-chicken.jpg' },
+    ],
+  },
+  {
+    id: 'live',
+    name: 'Live Cuisine Menu',
+    items: [
+      { id: 'liv1', name: 'Koyla Karahi', pricePerKg: 3000, minOrder: 3, popular: true, image: '/src/assets/images/menu/koyla-karahi.jpg' },
+      { id: 'liv2', name: 'Kashmiri Karahi', pricePerKg: 2900, minOrder: 3, image: '/src/assets/images/menu/kashmiri-karahi.jpg' },
+      { id: 'liv3', name: 'Shinwari Karahi', pricePerKg: 2800, minOrder: 3, popular: true, image: '/src/assets/images/menu/shinwari-karahi.jpg' },
+      { id: 'liv4', name: 'Mughlai Karahi', pricePerKg: 2900, minOrder: 3, image: '/src/assets/images/menu/mughlai-karahi.jpg' },
+      { id: 'liv5', name: 'Chicken White Handi', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/chicken-white-handi-live.jpg' },
+      { id: 'liv6', name: 'Chicken Paneer Reshmi Handi', pricePerKg: 2700, minOrder: 3, image: '/src/assets/images/menu/chicken-paneer-reshmi-handi.jpg' },
+      { id: 'liv7', name: 'Singapori Rice', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/singapori-rice.jpg' },
+      { id: 'liv8', name: 'Tawa Fish', pricePerKg: 2800, minOrder: 3, image: '/src/assets/images/menu/tawa-fish.jpg' },
+      { id: 'liv9', name: 'Karakat', pricePerKg: 2600, minOrder: 3, image: '/src/assets/images/menu/karakat.jpg' },
+    ],
+  },
+  {
+    id: 'desserts',
+    name: 'Dessert Menu',
+    items: [
+      { id: 'des1', name: 'Zarda (Special)', pricePerKg: 1200, minOrder: 3, popular: true, image: '/src/assets/images/menu/zarda.jpg' },
+      { id: 'des2', name: 'Rabri Kheer / Pista Rabri Kheer', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/rabri-kheer.jpg' },
+      { id: 'des3', name: 'Lab-e-Shireen', pricePerKg: 1500, minOrder: 3, image: '/src/assets/images/menu/lab-e-shireen.jpg' },
+      { id: 'des4', name: 'Cream Cocktail (Vanilla & Mango)', pricePerKg: 1200, minOrder: 3, image: '/src/assets/images/menu/cream-cocktail.jpg' },
+      { id: 'des5', name: 'Ice Cocktail', pricePerKg: 1000, minOrder: 3, image: '/src/assets/images/menu/ice-cocktail.jpg' },
+      { id: 'des6', name: 'Cherry Crunch Cocktail', pricePerKg: 1300, minOrder: 3, popular: true, image: '/src/assets/images/menu/cherry-crunch-cocktail.jpg' },
+      { id: 'des7', name: 'Doodh Dulari', pricePerKg: 1200, minOrder: 3, image: '/src/assets/images/menu/doodh-dulari.jpg' },
+      { id: 'des8', name: 'Alaska (Vanilla & Mango)', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/alaska.jpg' },
+      { id: 'des9', name: 'Fruit Trifle', pricePerKg: 1500, minOrder: 3, popular: true, image: '/src/assets/images/menu/fruit-trifle.jpg' },
+      { id: 'des10', name: 'Mango Delight', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/mango-delight.jpg' },
+      { id: 'des11', name: 'Shahi Tukra', pricePerKg: 1600, minOrder: 3, image: '/src/assets/images/menu/shahi-tukra.jpg' },
+      { id: 'des12', name: 'Dessert Bar (Continental)', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/dessert-bar.jpg' },
+      { id: 'des13', name: 'Pineapple Rassgulla', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/pineapple-rassgulla.jpg' },
+      { id: 'des14', name: 'Gajar Halwa', pricePerKg: 1200, minOrder: 3, popular: true, image: '/src/assets/images/menu/gajar-halwa.jpg' },
+      { id: 'des15', name: 'Loki Halwa', pricePerKg: 1000, minOrder: 3, image: '/src/assets/images/menu/loki-halwa.jpg' },
+      { id: 'des16', name: 'Dry Fruit Halwa', pricePerKg: 1600, minOrder: 3, image: '/src/assets/images/menu/dry-fruit-halwa.jpg' },
+      { id: 'des17', name: 'Rasmalai (Small)', pricePerKg: 1500, minOrder: 3, image: '/src/assets/images/menu/rasmalai.jpg' },
+      { id: 'des18', name: 'Gulab Jamun', pricePerKg: 1200, minOrder: 3, image: '/src/assets/images/menu/gulab-jamun.jpg' },
+      { id: 'des19', name: 'Special Suji Halwa', pricePerKg: 1000, minOrder: 3, image: '/src/assets/images/menu/suji-halwa.jpg' },
+    ],
+  },
+  {
+    id: 'icecream',
+    name: 'Ice Cream / Ice Cake / Kulfi Menu',
+    items: [
+      { id: 'ice1', name: 'Roasted Almond Ice Cream', pricePerKg: 1600, minOrder: 3, popular: true, image: '/src/assets/images/menu/roasted-almond-ice-cream.jpg' },
+      { id: 'ice2', name: 'Cisilion Ice Cream', pricePerKg: 1500, minOrder: 3, image: '/src/assets/images/menu/cisilion-ice-cream.jpg' },
+      { id: 'ice3', name: 'Strawberry Cheese Cake', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/strawberry-cheese-cake.jpg' },
+      { id: 'ice4', name: 'Mango Ice Cream', pricePerKg: 1400, minOrder: 3, popular: true, image: '/src/assets/images/menu/mango-ice-cream.jpg' },
+      { id: 'ice5', name: 'Badam Zafran Ice Cream', pricePerKg: 1700, minOrder: 3, image: '/src/assets/images/menu/badam-zafran-ice-cream.jpg' },
+      { id: 'ice6', name: 'Rose Malai Ice Cream', pricePerKg: 1600, minOrder: 3, image: '/src/assets/images/menu/rose-malai-ice-cream.jpg' },
+      { id: 'ice7', name: 'Gateau Cake Ice Cream', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/gateau-cake-ice-cream.jpg' },
+      { id: 'ice8', name: 'Cream Casata (Ice Cake)', pricePerKg: 2000, minOrder: 3, image: '/src/assets/images/menu/cream-casata.jpg' },
+      { id: 'ice9', name: 'Mango Delight (Ice Cake)', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/mango-delight-ice-cake.jpg' },
+      { id: 'ice10', name: 'Oreo Delight (Ice Cake)', pricePerKg: 2000, minOrder: 3, popular: true, image: '/src/assets/images/menu/oreo-delight.jpg' },
+      { id: 'ice11', name: 'Temptation (Ice Cake)', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/temptation.jpg' },
+      { id: 'ice12', name: 'Fruit Alaska (Ice Cake)', pricePerKg: 2000, minOrder: 3, image: '/src/assets/images/menu/fruit-alaska.jpg' },
+      { id: 'ice13', name: 'Baked Alaska (Ice Cake)', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/baked-alaska.jpg' },
+      { id: 'ice14', name: 'Crunch Kulfi', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/crunch-kulfi.jpg' },
+      { id: 'ice15', name: 'Mango Kulfi', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/mango-kulfi.jpg' },
+      { id: 'ice16', name: 'Badam Zafran Kulfi', pricePerKg: 1600, minOrder: 3, image: '/src/assets/images/menu/badam-zafran-kulfi.jpg' },
+      { id: 'ice17', name: 'Khoya Kulfi', pricePerKg: 1500, minOrder: 3, image: '/src/assets/images/menu/khoya-kulfi.jpg' },
+    ],
+  },
+  {
+    id: 'bars',
+    name: 'Fruit & Salad Bar Menu',
+    items: [
+      { id: 'bar1', name: 'Fruit Bar', pricePerKg: 2000, minOrder: 3, popular: true, image: '/src/assets/images/menu/fruit-bar.jpg' },
+      { id: 'bar2', name: 'Salad Bar (12 & 16 Bowls)', pricePerKg: 1800, minOrder: 3, image: '/src/assets/images/menu/salad-bar.jpg' },
+      { id: 'bar3', name: 'Salad Bar (Ice Box Stainless Steel)', pricePerKg: 2200, minOrder: 3, image: '/src/assets/images/menu/salad-bar-ice.jpg' },
+      { id: 'bar4', name: 'Italian Bar', pricePerKg: 2400, minOrder: 3, image: '/src/assets/images/menu/italian-bar.jpg' },
+    ],
+  },
+  {
+    id: 'dessertbar',
+    name: 'Dessert Bar Menu',
+    items: [
+      { id: 'db1', name: 'Dessert Bar (8 Items)', pricePerKg: 2500, minOrder: 3, popular: true, image: '/src/assets/images/menu/dessert-bar-8.jpg' },
+      { id: 'db2', name: 'Diamond Dessert Bar with Chocolate Fountain', pricePerKg: 3500, minOrder: 3, popular: true, image: '/src/assets/images/menu/diamond-dessert-bar.jpg' },
+      { id: 'db3', name: 'SP Dessert Bar with Waffle Ice Cream (Live)', pricePerKg: 4000, minOrder: 3, image: '/src/assets/images/menu/waffle-ice-cream.jpg' },
+    ],
+  },
+  {
+    id: 'refreshments',
+    name: 'Live Refreshments Stall Menu',
+    items: [
+      { id: 'ref1', name: 'Chana Chat with SP Spices', pricePerKg: 1200, minOrder: 3, popular: true, image: '/src/assets/images/menu/chana-chat.jpg' },
+      { id: 'ref2', name: 'Dahi Baray with Crackers', pricePerKg: 1400, minOrder: 3, image: '/src/assets/images/menu/dahi-baray.jpg' },
+      { id: 'ref3', name: 'SP Gol Gappay', pricePerKg: 1000, minOrder: 3, popular: true, image: '/src/assets/images/menu/gol-gappay.jpg' },
+      { id: 'ref4', name: 'Fresh Juices & Moctail', pricePerKg: 1500, minOrder: 3, image: '/src/assets/images/menu/fresh-juices.jpg' },
+      { id: 'ref5', name: 'SP Limca Stall (Many Flavours)', pricePerKg: 1200, minOrder: 3, image: '/src/assets/images/menu/limca-stall.jpg' },
+      { id: 'ref6', name: 'Tea, Green Tea & Dood Patti Chai', pricePerKg: 800, minOrder: 3, image: '/src/assets/images/menu/chai-tea.jpg' },
+      { id: 'ref7', name: 'Coffee / Cappuccino & Many More', pricePerKg: 1000, minOrder: 3, image: '/src/assets/images/menu/coffee-cappuccino.jpg' },
+      { id: 'ref8', name: 'Pan Stall', pricePerKg: 600, minOrder: 3, image: '/src/assets/images/menu/paan-stall.jpg' },
+    ],
+  },
+];
+
+export const WHATSAPP_NUMBER = '923332187562';
+export const RESTAURANT_NAME = 'Hanif Foods & Caterers';
